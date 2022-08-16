@@ -1,0 +1,1 @@
+This is my Wikipedia test project initiated to test the usability of Github wiki functionality to maintain knowledge articles for my personal use. These knowledge articles are primarily user guides and technical documentation from various projects.   
